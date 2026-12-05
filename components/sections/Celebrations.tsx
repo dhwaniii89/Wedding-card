@@ -42,20 +42,15 @@ export function Celebrations() {
                 className="relative h-[472px] w-[315px] min-w-[315px] shrink-0 snap-start overflow-clip shadow-[0px_27px_58.8px_0px_rgba(68,68,38,0.21)]"
               >
                 <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-                  
-<Image
-  src={images.celebrationCard}
-  alt=""
-  fill
-  sizes="400px"
-  draggable={false}
-  style={{
-    ...event.crop,
-    width: "100%",
-    maxWidth: "none",
-  }}
-/>
-
+                  <Image
+                    src={images.celebrationCard}
+                    alt=""
+                    fill
+                    sizes="400px"
+                    draggable={false}
+                    style={{ ...event.crop, maxWidth: "none" }}
+                  />
+                </div>
                 <span
                   aria-hidden
                   className="pointer-events-none absolute inset-0 border-[0.8px] border-solid border-[rgba(180,151,84,0.62)]"
